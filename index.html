@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carta de San Valentín</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="vines" aria-hidden="true"></div>
+  </div>
+
+  <main class="wrap">
+    <header class="top">
+      <div class="badge">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <p>Para: <strong>Jimena</strong></p>
+      </div>
+    </header>
+
+    <section class="stage">
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir carta">
+        <div class="env-shadow"></div>
+
+        <div class="env-body">
+          <div class="env-flap"></div>
+          <div class="env-front"></div>
+
+          <div class="seal" aria-hidden="true">
+            <div class="eye eye-left"></div>
+            <div class="eye eye-right"></div>
+            <div class="stitch"></div>
+          </div>
+
+          <article class="letter" id="letter" aria-hidden="true">
+            <div class="paper">
+              <div class="paper-top">
+                <h1>Feliz San Valentín</h1>
+                <p class="subtitle">— una carta desde la puerta secreta —</p>
+              </div>
+
+              <div class="paper-body">
+                <p>
+                  Mi <span class="accent">persona favorita</span>,
+                </p>
+                <p>
+                  Si existieran dos mundos, yo te elegiría en ambos: en el real y en el
+                  que brilla raro y parece sueño. Contigo, hasta lo misterioso se siente
+                  seguro.
+                </p>
+                <p>
+                  Me gusta cómo haces que lo simple tenga magia: tu risa, tus mensajes,
+                  tu forma de mirar la vida. Eres mi suerte bonita.
+                </p>
+                <p>
+                  Prometo ser tu refugio cuando el día pese, y tu cómplice cuando quieras
+                  aventuras. Hoy solo quiero decirte: <span class="accent">te amo</span>
+                  y me encantas.
+                </p>
+
+                <div class="choices">
+                  <p class="question">¿Aceptas ser mi San Valentín?</p>
+                  <div class="buttons">
+                    <button class="btn yes" id="yesBtn" type="button">Sí 💙</button>
+                    <button class="btn no" id="noBtn" type="button">No 😅</button>
+                  </div>
+                  <p class="hint">Tip: intenta atrapar el “No” 😄</p>
+                </div>
+
+                <div class="signature">
+                  <p>Con amor,</p>
+                  <p class="name">Tu novio</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="tap">Haz clic en el sobre para abrir ✉️</p>
+      </div>
+    </section>
+
+    <footer class="bottom">
+      <p class="mini">Hecho con amor — estilo “puerta secreta”.</p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
